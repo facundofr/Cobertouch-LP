@@ -1,0 +1,22 @@
+---
+import "@/styles/global.css"
+
+interface Props {
+  title?: string
+}
+
+const { title = "Cober Touch – Tu cobertura médica siempre a mano" } = Astro.props
+---
+
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="Accedé a todos los servicios de Cober desde tu celular. Credencial digital, turnos, autorizaciones y videoconsultas." />
+    <title>{title}</title>
+  </head>
+  <body class="antialiased">
+    <slot />
+  </body>
+</html>
